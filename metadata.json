@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Voice Clone Generator",
+  "description": "Upload or record an audio sample, then enter text to generate speech using a pre-built voice. This application demonstrates advanced text-to-speech capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
